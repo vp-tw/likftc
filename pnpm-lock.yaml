@@ -7,6 +7,7 @@ settings:
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@1.5.1
   vitest@*: 5.1.0
+  '@types/react@19.3.3>csstype': 3.2.3
   octane@0.7.1>alien-signals: 3.2.1
   undici@8.11.2: 8.12.3
   launch-editor@2.14.1: 2.14.2
@@ -7461,11 +7462,11 @@ snapshots:
 
   '@types/react@19.2.18':
     dependencies:
-      csstype: 3.2.4
+      csstype: 3.2.3
 
   '@types/react@19.3.3':
     dependencies:
-      csstype: 3.2.4
+      csstype: 3.2.3
 
   '@types/sax@1.2.7':
     dependencies:

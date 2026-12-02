@@ -43,6 +43,8 @@ verifyDepsBeforeRun: error
 overrides:
   "vite@*": "npm:@voidzero-dev/vite-plus-core@1.5.1"
   "vitest@*": "5.1.0"
+  # Octane extends React CSSProperties and pins csstype 3.2.3 for hyphenated keys.
+  "@types/react@19.3.3>csstype": "3.2.3"
   "octane@0.7.1>alien-signals": "3.2.1"
   # Security fixes for the current transitive graph; keep parent upgrades scoped.
   "undici@8.11.2": "8.12.3"
