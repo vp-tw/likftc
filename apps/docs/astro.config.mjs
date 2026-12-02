@@ -52,6 +52,7 @@ export default defineConfig({
       components: {
         Footer: "./src/components/Footer.astro",
         PageTitle: "./src/components/PageTitle.astro",
+        Search: "./src/components/Search.astro",
         SiteTitle: "./src/components/SiteTitle.astro",
       },
       customCss: ["./src/styles/global.css"],

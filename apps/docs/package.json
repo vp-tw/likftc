@@ -19,7 +19,7 @@
     "shiki": "4.6.0"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10"
+    "@astrojs/check": "0.9.12"
   },
   "engines": {
     "node": "24.18.0",
