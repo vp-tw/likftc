@@ -190,11 +190,9 @@ import filterVortexStyles from "../styles/filter-vortex-stage.css?raw";
       stage.dataset["motion"] = reduced.matches ? "reduced" : "full";
       playbackControl.hidden = reduced.matches;
       playbackControl.setAttribute("aria-pressed", String(userPaused));
-      playbackControl.setAttribute(
-        "aria-label",
-        userPaused ? "Resume automatic animation" : "Pause automatic animation",
-      );
-      playbackLabel.textContent = userPaused ? "Play" : "Pause";
+      const action = userPaused ? "Play" : "Pause";
+      playbackControl.setAttribute("aria-label", `${action} automatic animation`);
+      playbackLabel.textContent = action;
     }
 
     function randomEntryOrigin(): {
