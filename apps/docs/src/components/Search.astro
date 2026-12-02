@@ -5,11 +5,15 @@ import Search from "@astrojs/starlight/components/Search.astro";
 <Search {...Astro.props} />
 
 <script is:inline>
-  // Starlight has already selected the platform shortcut displayed on this button.
+  // Keep word boundaries between the visible label and Starlight's platform-specific keys.
   (() => {
     const button = document.querySelector("site-search button[data-open-modal]");
     const label = button?.getAttribute("aria-label");
-    const shortcut = button?.querySelector("kbd")?.textContent.trim();
-    if (label && shortcut) button.setAttribute("aria-label", `${label} ${shortcut}`);
+    const shortcut = button?.querySelector("kbd");
+    const keys = shortcut?.querySelectorAll("kbd");
+    if (!label || !keys?.length) return;
+    shortcut.before(" ");
+    for (const key of keys) key.prepend(" ");
+    button.setAttribute("aria-label", `${label} ${shortcut.textContent.trim()}`);
   })();
 </script>
