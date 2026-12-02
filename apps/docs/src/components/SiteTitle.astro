@@ -4,7 +4,7 @@ import LogoMark from "./LogoMark.astro";
 const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 ---
 
-<a class="brand-lockup" href={siteTitleHref} aria-label={`${siteTitle} home`}>
+<a class="brand-lockup" href={siteTitleHref}>
   <span class="brand-mark"><LogoMark /></span>
   <span>{siteTitle}</span>
   <small>list identity</small>
